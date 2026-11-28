@@ -1,0 +1,51 @@
+{
+  "name": "Invoice Reconciler",
+  "description": "Matches supplier invoices against purchase orders and flags discrepancies.",
+  "version": "2.3.0",
+  "protocolVersion": "1.0",
+  "provider": {
+    "organization": "Example Finance Ltd",
+    "url": "https://example.com"
+  },
+  "supportedInterfaces": [
+    {
+      "url": "https://agents.example.com/a2a/v1",
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "1.0"
+    }
+  ],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false
+  },
+  "securitySchemes": {
+    "oauth": {
+      "oauth2SecurityScheme": {
+        "flows": {
+          "clientCredentials": {
+            "tokenUrl": "https://auth.example.com/oauth2/token",
+            "scopes": {
+              "invoices:read": "Read invoices"
+            }
+          }
+        }
+      }
+    }
+  },
+  "security": [
+    {
+      "oauth": ["invoices:read"]
+    }
+  ],
+  "defaultInputModes": ["application/json"],
+  "defaultOutputModes": ["application/json"],
+  "skills": [
+    {
+      "id": "reconcile",
+      "name": "Reconcile invoices",
+      "description": "Compares an invoice with its purchase order and returns mismatched lines.",
+      "tags": ["finance", "accounts-payable"],
+      "examples": ["Reconcile invoice INV-1042 against PO-77"]
+    }
+  ]
+}

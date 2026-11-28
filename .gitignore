@@ -1,0 +1,6 @@
+/peerward
+/dist/
+*.pem
+!testdata/**/*.pem
+coverage.out
+*.sarif

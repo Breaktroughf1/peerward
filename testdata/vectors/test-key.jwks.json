@@ -1,0 +1,11 @@
+{
+  "keys": [
+    {
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "x": "e4JIrfu-GJtruV75bDw95F1tzuLOoiB6juwe260aK_I",
+      "kid": "peerward-test-ed25519",
+      "alg": "EdDSA"
+    }
+  ]
+}

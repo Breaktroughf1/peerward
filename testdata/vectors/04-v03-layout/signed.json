@@ -1,0 +1,37 @@
+{
+  "additionalInterfaces": [
+    {
+      "transport": "GRPC",
+      "url": "https://legacy.example.com/grpc"
+    }
+  ],
+  "capabilities": {
+    "streaming": true
+  },
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "text/plain"
+  ],
+  "description": "A v0.3-style card.",
+  "name": "Legacy",
+  "preferredTransport": "JSONRPC",
+  "protocolVersion": "0.3.0",
+  "signatures": [
+    {
+      "protected": "eyJhbGciOiJFZERTQSIsImtpZCI6InBlZXJ3YXJkLXRlc3QtZWQyNTUxOSIsInR5cCI6IkpPU0UifQ",
+      "signature": "X1E5VFFeRC2ZKcNYEYHtqTLj24zyr3GvBTOIziIBIFrECXG9aTxH46GYHsjLZ9trvEWbiC5Bn2EeE-vUU8lHAQ"
+    }
+  ],
+  "skills": [
+    {
+      "description": "Old skill.",
+      "id": "legacy",
+      "name": "Legacy",
+      "tags": []
+    }
+  ],
+  "url": "https://legacy.example.com/a2a",
+  "version": "0.9.0"
+}

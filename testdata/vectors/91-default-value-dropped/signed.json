@@ -1,0 +1,34 @@
+{
+  "capabilities": {
+    "extensions": [],
+    "pushNotifications": false
+  },
+  "defaultInputModes": [],
+  "defaultOutputModes": [],
+  "description": "",
+  "name": "Defaults",
+  "protocolVersion": "1.0",
+  "signatures": [
+    {
+      "protected": "eyJhbGciOiJFZERTQSIsImtpZCI6InBlZXJ3YXJkLXRlc3QtZWQyNTUxOSIsInR5cCI6IkpPU0UifQ",
+      "signature": "JIjoDOPbSkOeLlcFQtKnFVcZBcLqZLn9qfkaL7s1ZP8uHus9RweaAvYrSL3kXkVoPf_odw6ZbfenwpVsbuD3BA"
+    }
+  ],
+  "skills": [
+    {
+      "description": "Does nothing.",
+      "examples": [],
+      "id": "noop",
+      "name": "Noop",
+      "tags": []
+    }
+  ],
+  "supportedInterfaces": [
+    {
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "1.0",
+      "url": "https://d.example.com/a2a"
+    }
+  ],
+  "version": "1.0.0"
+}
