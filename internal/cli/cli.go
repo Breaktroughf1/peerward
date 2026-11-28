@@ -14,13 +14,13 @@ import (
 	"strings"
 	"time"
 
-	"github.com/BreaktroughF1/peerward/internal/audit"
-	"github.com/BreaktroughF1/peerward/internal/card"
-	"github.com/BreaktroughF1/peerward/internal/fetch"
-	"github.com/BreaktroughF1/peerward/internal/jcs"
-	"github.com/BreaktroughF1/peerward/internal/jose"
-	"github.com/BreaktroughF1/peerward/internal/lock"
-	"github.com/BreaktroughF1/peerward/internal/report"
+	"github.com/Breaktroughf1/peerward/internal/audit"
+	"github.com/Breaktroughf1/peerward/internal/card"
+	"github.com/Breaktroughf1/peerward/internal/fetch"
+	"github.com/Breaktroughf1/peerward/internal/jcs"
+	"github.com/Breaktroughf1/peerward/internal/jose"
+	"github.com/Breaktroughf1/peerward/internal/lock"
+	"github.com/Breaktroughf1/peerward/internal/report"
 )
 
 // Exit codes.

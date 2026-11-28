@@ -10,7 +10,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/BreaktroughF1/peerward/internal/audit"
+	"github.com/Breaktroughf1/peerward/internal/audit"
 )
 
 // Formats lists the supported output formats.
@@ -217,7 +217,7 @@ func writeSARIF(w io.Writer, findings []audit.Finding, o Options) error {
 		Version: "2.1.0",
 		Runs: []sarifRun{{
 			Tool: sarifTool{Driver: sarifDriver{Name: "peerward",
-				InformationURI: "https://github.com/BreaktroughF1/peerward", Version: o.Version, Rules: rules}},
+				InformationURI: "https://github.com/Breaktroughf1/peerward", Version: o.Version, Rules: rules}},
 			Results: results,
 		}},
 	}

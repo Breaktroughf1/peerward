@@ -15,9 +15,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/BreaktroughF1/peerward/internal/card"
-	"github.com/BreaktroughF1/peerward/internal/fetch"
-	"github.com/BreaktroughF1/peerward/internal/jose"
+	"github.com/Breaktroughf1/peerward/internal/card"
+	"github.com/Breaktroughf1/peerward/internal/fetch"
+	"github.com/Breaktroughf1/peerward/internal/jose"
 )
 
 const exampleCard = "../../examples/agent-card.json"

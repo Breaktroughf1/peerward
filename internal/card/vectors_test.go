@@ -8,7 +8,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/BreaktroughF1/peerward/internal/jose"
+	"github.com/Breaktroughf1/peerward/internal/jose"
 )
 
 // Cross-SDK conformance vectors live in testdata/vectors. Each case is a

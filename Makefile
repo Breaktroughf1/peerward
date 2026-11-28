@@ -1,5 +1,5 @@
 VERSION ?= $(shell git describe --tags --always --dirty 2>/dev/null || echo dev)
-LDFLAGS := -s -w -X github.com/BreaktroughF1/peerward/internal/cli.Version=$(VERSION)
+LDFLAGS := -s -w -X github.com/Breaktroughf1/peerward/internal/cli.Version=$(VERSION)
 
 .PHONY: build test race lint fuzz vectors cover clean
 

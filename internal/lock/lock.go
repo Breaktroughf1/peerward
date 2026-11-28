@@ -14,9 +14,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/BreaktroughF1/peerward/internal/audit"
-	"github.com/BreaktroughF1/peerward/internal/card"
-	"github.com/BreaktroughF1/peerward/internal/jose"
+	"github.com/Breaktroughf1/peerward/internal/audit"
+	"github.com/Breaktroughf1/peerward/internal/card"
+	"github.com/Breaktroughf1/peerward/internal/jose"
 )
 
 // SchemaVersion is the current peers.lock format version.

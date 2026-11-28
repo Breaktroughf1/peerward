@@ -10,8 +10,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/BreaktroughF1/peerward/internal/card"
-	"github.com/BreaktroughF1/peerward/internal/jose"
+	"github.com/Breaktroughf1/peerward/internal/card"
+	"github.com/Breaktroughf1/peerward/internal/jose"
 )
 
 // Severity orders findings.

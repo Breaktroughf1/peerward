@@ -4,8 +4,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/BreaktroughF1/peerward/internal/card"
-	"github.com/BreaktroughF1/peerward/internal/jose"
+	"github.com/Breaktroughf1/peerward/internal/card"
+	"github.com/Breaktroughf1/peerward/internal/jose"
 )
 
 const base = `{"name":"A","description":"%s","version":"1","protocolVersion":"1.0",

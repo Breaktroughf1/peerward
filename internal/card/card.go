@@ -17,8 +17,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/BreaktroughF1/peerward/internal/jcs"
-	"github.com/BreaktroughF1/peerward/internal/jose"
+	"github.com/Breaktroughf1/peerward/internal/jcs"
+	"github.com/Breaktroughf1/peerward/internal/jose"
 )
 
 // MaxCardBytes bounds card size; real cards are a few kilobytes.

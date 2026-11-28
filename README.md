@@ -26,7 +26,7 @@ https://invoices.partner.example/.well-known/agent-card.json
 ## Install
 
 ```bash
-go install github.com/BreaktroughF1/peerward/cmd/peerward@latest
+go install github.com/Breaktroughf1/peerward/cmd/peerward@latest
 ```
 
 Release binaries are signed with Sigstore cosign and carry SLSA build provenance, an SBOM and checksums. See [Verifying a release](#verifying-a-release).
@@ -70,7 +70,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: BreaktroughF1/peerward@v1   # pin to a commit SHA in production
+      - uses: Breaktroughf1/peerward@v1   # pin to a commit SHA in production
         with:
           command: check
           args: --audit
@@ -131,7 +131,7 @@ Peerward proves that a card was signed by a key you trust and has not changed si
 
 ```bash
 cosign verify-blob --certificate checksums.txt.pem --signature checksums.txt.sig \
-  --certificate-identity-regexp 'https://github.com/BreaktroughF1/peerward/' \
+  --certificate-identity-regexp 'https://github.com/Breaktroughf1/peerward/' \
   --certificate-oidc-issuer https://token.actions.githubusercontent.com checksums.txt
 ```
 
@@ -140,7 +140,7 @@ sha256sum --ignore-missing -c checksums.txt
 ```
 
 ```bash
-gh attestation verify peerward_*_linux_amd64.tar.gz --repo BreaktroughF1/peerward
+gh attestation verify peerward_*_linux_amd64.tar.gz --repo Breaktroughf1/peerward
 ```
 
 ## Development

@@ -19,7 +19,7 @@ import (
 	_ "crypto/sha256" // register hashes
 	_ "crypto/sha512"
 
-	"github.com/BreaktroughF1/peerward/internal/jcs"
+	"github.com/Breaktroughf1/peerward/internal/jcs"
 )
 
 // Signature is one entry of an Agent Card's "signatures" array: a JWS in

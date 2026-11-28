@@ -1,4 +1,4 @@
-module github.com/BreaktroughF1/peerward
+module github.com/Breaktroughf1/peerward
 
 go 1.27.0
 

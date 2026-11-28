@@ -7,9 +7,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/BreaktroughF1/peerward/internal/audit"
-	"github.com/BreaktroughF1/peerward/internal/card"
-	"github.com/BreaktroughF1/peerward/internal/jose"
+	"github.com/Breaktroughf1/peerward/internal/audit"
+	"github.com/Breaktroughf1/peerward/internal/card"
+	"github.com/Breaktroughf1/peerward/internal/jose"
 )
 
 const cardJSON = `{"name":"Peer","description":"d","version":"1","protocolVersion":"1.0",
