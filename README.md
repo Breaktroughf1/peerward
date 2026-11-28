@@ -25,9 +25,16 @@ https://invoices.partner.example/.well-known/agent-card.json
 
 ## Install
 
-```bash
-go install github.com/Breaktroughf1/peerward/cmd/peerward@latest
-```
+| Channel | Command |
+|---|---|
+| Homebrew | `brew install breaktroughf1/tap/peerward` |
+| npm | `npx peerward audit https://agent.example` |
+| PyPI | `uvx peerward audit https://agent.example` or `pipx install peerward` |
+| Go | `go install github.com/Breaktroughf1/peerward/cmd/peerward@latest` |
+| Container | `docker run --rm -v "$PWD:/src:ro" ghcr.io/breaktroughf1/peerward version` |
+| Binaries | [GitHub releases](https://github.com/Breaktroughf1/peerward/releases) |
+
+The npm and PyPI packages contain no binary: on first run they download the release archive for your platform and refuse it unless its SHA-256 matches the value pinned from the release's Sigstore-verified `checksums.txt`.
 
 Release binaries are signed with Sigstore cosign and carry SLSA build provenance, an SBOM and checksums. See [Verifying a release](#verifying-a-release).
 

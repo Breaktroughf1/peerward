@@ -4,3 +4,9 @@
 !testdata/**/*.pem
 coverage.out
 *.sarif
+packaging/out/
+packaging/npm/LICENSE
+packaging/pypi/LICENSE
+packaging/npm/lib/release.json
+packaging/pypi/src/peerward/_release.py
+__pycache__/

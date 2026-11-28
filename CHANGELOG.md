@@ -13,6 +13,9 @@ First release.
 - Text, JSON and SARIF 2.1.0 output, and a GitHub Action with code-scanning upload.
 - Cross-SDK canonicalisation and signature test vectors.
 
+### Distribution
+- Distribution: Homebrew (`breaktroughf1/tap/peerward`), npm (`peerward`), PyPI (`peerward`) and a signed container image (`ghcr.io/breaktroughf1/peerward`). The npm and PyPI packages download the release archive and check it against SHA-256 values pinned from the Sigstore-verified `checksums.txt`.
+
 ### Security
 - Built with Go 1.27.4; Go 1.24 has standard-library vulnerabilities. CI runs govulncheck, CodeQL and OpenSSF Scorecard.
 - Every GitHub Action is pinned to a commit SHA.

@@ -1,0 +1,44 @@
+{
+  "name": "peerward",
+  "version": "0.0.0",
+  "description": "Sign, verify, audit and pin A2A Agent Cards, and fail CI when a peer agent drifts (installs the signed peerward binary)",
+  "keywords": [
+    "a2a",
+    "agent-card",
+    "ai-agents",
+    "jws",
+    "signing",
+    "supply-chain-security",
+    "security",
+    "sarif"
+  ],
+  "homepage": "https://github.com/Breaktroughf1/peerward",
+  "bugs": "https://github.com/Breaktroughf1/peerward/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Breaktroughf1/peerward.git"
+  },
+  "license": "Apache-2.0",
+  "author": "Breaktrough (https://breaktroughf1.com)",
+  "bin": {
+    "peerward": "bin/peerward.js"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "os": [
+    "darwin",
+    "linux",
+    "win32"
+  ],
+  "cpu": [
+    "x64",
+    "arm64"
+  ]
+}
