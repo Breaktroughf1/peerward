@@ -88,7 +88,11 @@ func (k JWK) PublicKey() (crypto.PublicKey, error) {
 		if _, err := ec.NewPublicKey(point); err != nil {
 			return nil, fmt.Errorf("jwk: EC point is not on curve %s", k.Crv)
 		}
-		return &ecdsa.PublicKey{Curve: curve, X: new(big.Int).SetBytes(x), Y: new(big.Int).SetBytes(y)}, nil
+		pub, err := ecdsa.ParseUncompressedPublicKey(curve, point)
+		if err != nil {
+			return nil, fmt.Errorf("jwk: EC point is not on curve %s", k.Crv)
+		}
+		return pub, nil
 	case "OKP":
 		if k.Crv != "Ed25519" {
 			return nil, fmt.Errorf("jwk: unsupported OKP curve %q", k.Crv)
@@ -181,8 +185,12 @@ func FromPublicKey(pub crypto.PublicKey, kid string) (JWK, error) {
 			return JWK{}, errors.New("jwk: unsupported curve")
 		}
 		size := (p.Curve.Params().BitSize + 7) / 8
-		return JWK{Kty: "EC", Crv: crv, X: b64.EncodeToString(p.X.FillBytes(make([]byte, size))),
-			Y: b64.EncodeToString(p.Y.FillBytes(make([]byte, size))), Kid: kid}, nil
+		raw, err := p.Bytes()
+		if err != nil || len(raw) != 1+2*size {
+			return JWK{}, errors.New("jwk: invalid EC public key")
+		}
+		return JWK{Kty: "EC", Crv: crv, X: b64.EncodeToString(raw[1 : 1+size]),
+			Y: b64.EncodeToString(raw[1+size:]), Kid: kid}, nil
 	case ed25519.PublicKey:
 		return JWK{Kty: "OKP", Crv: "Ed25519", X: b64.EncodeToString(p), Kid: kid}, nil
 	case *rsa.PublicKey:

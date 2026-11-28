@@ -1,5 +1,9 @@
 # Peerward
 
+[![ci](https://github.com/Breaktroughf1/peerward/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Breaktroughf1/peerward/actions/workflows/ci.yml)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/Breaktroughf1/peerward/badge)](https://scorecard.dev/viewer/?uri=github.com/Breaktroughf1/peerward)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+
 **Pin your peers.** Peerward signs your A2A Agent Cards, verifies everyone else's, and pins the agents you trust in a `peers.lock`. A spoofed, re-signed or drifting agent then fails CI instead of receiving your data.
 
 Orchestrators fetch `/.well-known/agent-card.json` and then delegate tasks, and often credentials, to whatever the card says. A2A 1.0 lets cards carry a JWS signature, but clients only *SHOULD* verify it. In practice almost nobody signs, verification in the SDKs is opt-in, and signatures don't reliably verify across SDKs. Peerward closes that gap without changing your agent framework.
