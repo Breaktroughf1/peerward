@@ -2,7 +2,9 @@
 
 All notable changes are documented here. The format follows Keep a Changelog, and the project uses Semantic Versioning.
 
-## [Unreleased]
+## v0.1.0 — 2026-11-28
+
+First release.
 
 ### Added
 - `keygen`, `sign` and `verify` for A2A Agent Card JWS signatures over RFC 8785 canonical JSON: ES256/384/512, EdDSA, PS256/384/512 and RS256.
@@ -10,3 +12,8 @@ All notable changes are documented here. The format follows Keep a Changelog, an
 - `lock` and `check` with `peers.lock` v1, which pins full keys, endpoints, skills, auth schemes and protocol versions, with 12 drift rules.
 - Text, JSON and SARIF 2.1.0 output, and a GitHub Action with code-scanning upload.
 - Cross-SDK canonicalisation and signature test vectors.
+
+### Security
+- Built with Go 1.27.4; Go 1.24 has standard-library vulnerabilities. CI runs govulncheck, CodeQL and OpenSSF Scorecard.
+- Every GitHub Action is pinned to a commit SHA.
+- Releases are signed as a Sigstore bundle (`checksums.txt.sigstore.json`) and carry SLSA provenance and SBOMs.
