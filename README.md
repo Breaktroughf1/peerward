@@ -130,8 +130,8 @@ Peerward proves that a card was signed by a key you trust and has not changed si
 ## Verifying a release
 
 ```bash
-cosign verify-blob --certificate checksums.txt.pem --signature checksums.txt.sig \
-  --certificate-identity-regexp 'https://github.com/Breaktroughf1/peerward/' \
+cosign verify-blob --bundle checksums.txt.sigstore.json \
+  --certificate-identity "https://github.com/Breaktroughf1/peerward/.github/workflows/release.yml@refs/tags/vX.Y.Z" \
   --certificate-oidc-issuer https://token.actions.githubusercontent.com checksums.txt
 ```
 
@@ -140,7 +140,7 @@ sha256sum --ignore-missing -c checksums.txt
 ```
 
 ```bash
-gh attestation verify peerward_*_linux_amd64.tar.gz --repo Breaktroughf1/peerward
+gh attestation verify peerward_X.Y.Z_linux_amd64.tar.gz --repo Breaktroughf1/peerward
 ```
 
 ## Development
