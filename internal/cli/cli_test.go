@@ -9,6 +9,7 @@ import (
 	"net/http/httptest"
 	"os"
 	"path/filepath"
+	"runtime"
 	"strings"
 	"sync"
 	"testing"
@@ -60,7 +61,7 @@ func TestLocalFlow(t *testing.T) {
 	if r := run(t, env, "keygen", "--out", "k.pem", "--kid", "k1"); r.code != 0 {
 		t.Fatalf("keygen: %+v", r)
 	}
-	if st, _ := os.Stat("k.pem"); st.Mode().Perm() != 0o600 {
+	if st, _ := os.Stat("k.pem"); runtime.GOOS != "windows" && st.Mode().Perm() != 0o600 {
 		t.Errorf("private key mode %v", st.Mode().Perm())
 	}
 	if r := run(t, env, "keygen", "--out", "k.pem"); r.code != ExitUsage {
