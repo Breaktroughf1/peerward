@@ -1,0 +1,11 @@
+{
+  "name": "Defaults",
+  "description": "",
+  "version": "1.0.0",
+  "protocolVersion": "1.0",
+  "supportedInterfaces": [{"url": "https://d.example.com/a2a", "protocolBinding": "JSONRPC", "protocolVersion": "1.0"}],
+  "capabilities": {"streaming": false, "pushNotifications": false, "extensions": []},
+  "defaultInputModes": [],
+  "defaultOutputModes": [],
+  "skills": [{"id": "noop", "name": "Noop", "description": "Does nothing.", "tags": [], "examples": []}]
+}

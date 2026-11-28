@@ -1,0 +1,36 @@
+{
+  "capabilities": {},
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "text/plain"
+  ],
+  "description": "Echoes input.",
+  "name": "Echo",
+  "protocolVersion": "1.0",
+  "signatures": [
+    {
+      "protected": "eyJhbGciOiJFZERTQSIsImtpZCI6InBlZXJ3YXJkLXRlc3QtZWQyNTUxOSIsInR5cCI6IkpPU0UifQ",
+      "signature": "KY8mX0MPcWaTXH1-Wv3UgfMKrHCqWsL0LgYWkgdobvARQBh4rUVFW8PR-6vSTBw4aI6acrlL8nzy31Uopl6fAQ"
+    }
+  ],
+  "skills": [
+    {
+      "description": "Returns the input text.",
+      "id": "echo",
+      "name": "Echo",
+      "tags": [
+        "util"
+      ]
+    }
+  ],
+  "supportedInterfaces": [
+    {
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "1.0",
+      "url": "https://echo.example.com/a2a"
+    }
+  ],
+  "version": "1.0.0"
+}
