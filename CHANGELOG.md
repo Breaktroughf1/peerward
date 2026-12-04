@@ -2,6 +2,11 @@
 
 All notable changes are documented here. The format follows Keep a Changelog, and the project uses Semantic Versioning.
 
+## Unreleased
+
+### Changed
+- The npm package is published as `@breaktroughf1/peerward` under the Breaktroughf1 npm organization (`npx @breaktroughf1/peerward`). The command it installs is still `peerward`; the PyPI, Homebrew, Go and container names are unchanged.
+
 ## v0.1.1 — 2026-12-04
 
 ### Changed

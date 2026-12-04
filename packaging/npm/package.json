@@ -1,5 +1,5 @@
 {
-  "name": "peerward",
+  "name": "@breaktroughf1/peerward",
   "version": "0.0.0",
   "description": "Sign, verify, audit and pin A2A Agent Cards, and fail CI when a peer agent drifts (installs the signed peerward binary)",
   "keywords": [

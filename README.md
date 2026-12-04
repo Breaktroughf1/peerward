@@ -28,7 +28,7 @@ https://invoices.partner.example/.well-known/agent-card.json
 | Channel | Command |
 |---|---|
 | Homebrew | `brew install breaktroughf1/tap/peerward` |
-| npm | `npx peerward audit https://agent.example` |
+| npm | `npx @breaktroughf1/peerward audit https://agent.example` |
 | PyPI | `uvx peerward audit https://agent.example` or `pipx install peerward` |
 | Go | `go install github.com/Breaktroughf1/peerward/cmd/peerward@latest` |
 | Container | `docker run --rm -v "$PWD:/src:ro" ghcr.io/breaktroughf1/peerward version` |
