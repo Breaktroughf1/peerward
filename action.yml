@@ -1,4 +1,4 @@
-name: Peerward
+name: Peerward Audit
 description: Pin your peers. Verify A2A Agent Card signatures and fail CI when pinned agents drift.
 author: Breaktrough
 branding:

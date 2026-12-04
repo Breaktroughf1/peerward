@@ -2,6 +2,11 @@
 
 All notable changes are documented here. The format follows Keep a Changelog, and the project uses Semantic Versioning.
 
+## v0.1.1 — 2026-12-04
+
+### Changed
+- The GitHub Action is now named "Peerward Audit" so it can be listed on GitHub Marketplace, where the name "Peerward" belongs to an existing account. Workflows that use `Breaktroughf1/peerward@…` are unaffected, and the CLI and its npm and PyPI packages are unchanged.
+
 ## v0.1.0 — 2026-11-28
 
 First release.
