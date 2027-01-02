@@ -71,6 +71,5 @@ release:
     gh attestation verify peerward_{{ .Version }}_linux_amd64.tar.gz --repo Breaktroughf1/peerward
     ```
 
-changelog:
-  # Release notes come from CHANGELOG.md (--release-notes in release.yml).
-  disable: true
+# Release notes come from CHANGELOG.md (--release-notes in release.yml). Do not
+# set changelog.disable: GoReleaser then skips loading that file too.
